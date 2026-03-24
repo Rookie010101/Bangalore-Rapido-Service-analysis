@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛵 Bang Rapido Analysis
+# 🛵 Bangalore Rapido Analysis
 
 ### *Decoding Bangalore's Ride-Hailing Patterns with Data*
 
